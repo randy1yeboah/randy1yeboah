@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Randy
 
-<!--
-**randy1yeboah/randy1yeboah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm based in Aurora, Colorado. I finished the coursework for my Cybersecurity degree at CSU Global and have held CompTIA Security+ since January 2026.
 
-Here are some ideas to get you started:
+I've worked in armed security, and for the past two years I've volunteered on my church's tech team, handling AV, hardware and network issues.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm looking for entry-level work in IT support or security.
+
+## What you'll find here
+
+Projects from my degree program: SQL databases, C++ programs, a small website about Ghana, and digital forensics labs. I'm adding them over time.
+
+## Skills
+
+- Security: Security+, Wireshark, digital forensics, incident reports
+- Databases: MySQL and SQL
+- Programming: C++, HTML, CSS, JavaScript, R
+- Systems: Windows, Hyper-V, network troubleshooting
+
+## Contact
+
+kofijackson869@gmail.com
